@@ -1,0 +1,3 @@
+#[Running Docker on Hyper-V](http://www.henning.ms/2015/05/11/running-docker-on-hyper-v/)
+
+By default Docker replies on VirtualBox on Windows. But VirtualBox won't run if Hyper-V is already installed, due to [this issue](http://superuser.com/questions/597121/vt-x-amd-v-hardware-acceleration-is-not-available-on-your-system). This article documents how to use Docker with Hyper-V rather than the default VirtualBox.
